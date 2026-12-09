@@ -19,35 +19,55 @@
 
 <br clear="right" />
 
+
 ## 🛠️ Tech Stack & Tools
 
 <p align="left">
+  <!-- Programming Languages -->
   <img src="https://skillicons.dev/icons?i=py" alt="Python" height="48" />
   <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" height="48" />
   <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" height="48" />
   <img src="https://skillicons.dev/icons?i=java" alt="Java" height="48" />
   <img src="https://skillicons.dev/icons?i=cpp" alt="C++" height="48" />
+  <!-- Frontend -->
   <img src="https://skillicons.dev/icons?i=react" alt="React" height="48" />
   <img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" height="48" />
   <img src="https://skillicons.dev/icons?i=angular" alt="Angular" height="48" />
   <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" height="48" />
   <img src="https://skillicons.dev/icons?i=redux" alt="Redux" height="48" />
+  <!-- Backend -->
   <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" height="48" />
-  <img src="https://skillicons.dev/icons?i=express" alt="Express" height="48" />
+  <img src="https://skillicons.dev/icons?i=express" alt="Express.js" height="48" />
   <img src="https://skillicons.dev/icons?i=spring" alt="Spring Boot" height="48" />
   <img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" height="48" />
+  <img src="https://cdn.simpleicons.org/socketdotio" alt="Socket.IO" height="48" />
+  <!-- AI & Automation -->
+  <a href="https://www.langchain.com/langgraph" target="_blank">
+    <img src="https://avatars.githubusercontent.com/u/126733545?s=200&v=4" alt="LangChain / LangGraph" height="48" />
+  </a>
+  <a href="https://n8n.io/" target="_blank">
+    <img src="https://avatars.githubusercontent.com/u/45487711?s=200&v=4" alt="n8n" height="48" />
+  </a>
+  <img src="https://cdn.simpleicons.org/zapier" alt="Zapier" height="48" />
+  <img src="https://cdn.simpleicons.org/meta" alt="Meta APIs" height="48" />
+  <img src="https://cdn.simpleicons.org/modelcontextprotocol" alt="Model Context Protocol" height="48" />
+  <!-- Machine Learning -->
   <img src="https://skillicons.dev/icons?i=pytorch" alt="PyTorch" height="48" />
   <img src="https://skillicons.dev/icons?i=tensorflow" alt="TensorFlow" height="48" />
-  <a href="https://www.langchain.com/langgraph" target="_blank"><img src="https://avatars.githubusercontent.com/u/126733545?s=200&v=4" alt="LangChain / LangGraph" height="48" /></a>
-  <a href="https://n8n.io/" target="_blank"><img src="https://avatars.githubusercontent.com/u/45487711?s=200&v=4" alt="n8n" height="48" /></a>
+  <img src="https://cdn.simpleicons.org/numpy" alt="NumPy" height="48" />
+  <img src="https://cdn.simpleicons.org/pandas" alt="Pandas" height="48" />
+  <img src="https://cdn.simpleicons.org/scikitlearn" alt="Scikit-learn" height="48" />
+  <!-- Databases -->
   <img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" height="48" />
   <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" height="48" />
   <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" height="48" />
+  <!-- Tools & DevOps -->
   <img src="https://skillicons.dev/icons?i=docker" alt="Docker" height="48" />
   <img src="https://skillicons.dev/icons?i=git" alt="Git" height="48" />
   <img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="48" />
   <img src="https://skillicons.dev/icons?i=postman" alt="Postman" height="48" />
   <img src="https://skillicons.dev/icons?i=linux" alt="Linux" height="48" />
+  <img src="https://cdn.simpleicons.org/jira" alt="Jira" height="48" />
 </p>
 
 ## 🏅 Certifications
